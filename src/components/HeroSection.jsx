@@ -1,13 +1,14 @@
 import { Cpu, Smartphone } from "lucide-react";
 import { CtaButton } from "./CtaButton";
+import { VideoPlayer } from "./VideoPlayer";
 
 export function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-white pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Coluna de texto + CTA (sempre primeiro no mobile) */}
-          <div className="lg:col-span-7">
+          {/* Coluna de texto + CTA */}
+          <div className="max-w-4xl lg:col-span-12">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#2563EB]/20 bg-[#EFF6FF] px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#2563EB] sm:text-sm">
               <Cpu className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Inteligência Artificial</span>
@@ -17,6 +18,11 @@ export function HeroSection() {
               ESTÃO PAGANDO PESSOAS PARA ENSINAR INTELIGÊNCIA ARTIFICIAL USANDO
               ATIVIDADES DO DIA A DIA!
             </h1>
+
+            <VideoPlayer
+              className="mt-6 w-full max-w-sm"
+              src="https://qmtneqdrsogfbvrgblqj.supabase.co/storage/v1/object/public/vsl/vslll.mp4"
+            />
 
             <p className="mt-5 text-lg leading-relaxed font-semibold text-[#2563EB] sm:text-xl">
               Você não precisa programar, criar aplicativos ou ser especialista
@@ -51,18 +57,6 @@ export function HeroSection() {
 
             <div className="mt-8">
               <CtaButton />
-            </div>
-          </div>
-
-          {/* Coluna da imagem em primeira pessoa (mãos visíveis) */}
-          <div className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-50 shadow-lg shadow-slate-900/5">
-              <img
-                src="/images/hero-pov.jpg"
-                alt="Visão em primeira pessoa das mãos dobrando uma camiseta sobre uma mesa iluminada"
-                fetchPriority="high"
-                className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
-              />
             </div>
           </div>
         </div>
